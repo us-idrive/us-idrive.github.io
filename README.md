@@ -1,4 +1,4 @@
-# Independent IDrive Guides
+# IDrive Guides
 
 Upload the contents of this ZIP to the root of the us-idrive.github.io repository, preserving the articles/ folder and .nojekyll. Select Settings > Pages > Deploy from a branch > main > / (root).
 
